@@ -1,4 +1,4 @@
-%global		priority	65-2
+%global		priority	68
 %global		fontname	ipa-pgothic
 %global		fontconf	%{priority}-%{fontname}.conf
 %global		archiveversion	00303
@@ -6,10 +6,9 @@
 
 Name:		%{fontname}-fonts
 Version:	003.03
-Release:	5%{?dist}
+Release:	18%{?dist}
 Summary:	Japanese Proportional Gothic-typeface OpenType font by IPA
 
-Group:		User Interface/X
 License:	IPA
 URL:		http://ossipedia.ipa.go.jp/ipafont/
 Source0:	http://info.openlab.ipa.go.jp/ipafont/fontdata/%{archivename}.zip
@@ -46,12 +45,52 @@ ln -s	%{_fontconfig_templatedir}/%{fontconf}	\
 
 %_font_pkg -f %{fontconf} *.ttf
 
-%doc Readme_%{archivename}.txt IPA_Font_License_Agreement_v1.0.txt
+%doc Readme_%{archivename}.txt
+%license IPA_Font_License_Agreement_v1.0.txt
 
 
 %changelog
-* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 003.03-5
-- Mass rebuild 2013-12-27
+* Tue Jan 26 2021 Fedora Release Engineering <releng@fedoraproject.org> - 003.03-18
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_34_Mass_Rebuild
+
+* Tue Jul 28 2020 Fedora Release Engineering <releng@fedoraproject.org> - 003.03-17
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_33_Mass_Rebuild
+
+* Wed Jan 29 2020 Fedora Release Engineering <releng@fedoraproject.org> - 003.03-16
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_32_Mass_Rebuild
+
+* Thu Jul 25 2019 Fedora Release Engineering <releng@fedoraproject.org> - 003.03-15
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_31_Mass_Rebuild
+
+* Fri Feb 01 2019 Fedora Release Engineering <releng@fedoraproject.org> - 003.03-14
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_30_Mass_Rebuild
+
+* Fri Jul 13 2018 Fedora Release Engineering <releng@fedoraproject.org> - 003.03-13
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_29_Mass_Rebuild
+
+* Wed Feb 07 2018 Fedora Release Engineering <releng@fedoraproject.org> - 003.03-12
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
+
+* Mon Jan 22 2018 Akira TAGOH <tagoh@redhat.com> - 003.03-11
+- Update the priority to change the default font to Noto.
+
+* Wed Jul 26 2017 Fedora Release Engineering <releng@fedoraproject.org> - 003.03-10
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_27_Mass_Rebuild
+
+* Fri Feb 10 2017 Fedora Release Engineering <releng@fedoraproject.org> - 003.03-9
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_26_Mass_Rebuild
+
+* Thu Feb 04 2016 Fedora Release Engineering <releng@fedoraproject.org> - 003.03-8
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_24_Mass_Rebuild
+
+* Wed Jun 17 2015 Fedora Release Engineering <rel-eng@lists.fedoraproject.org> - 003.03-7
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_23_Mass_Rebuild
+
+* Sat Jun 07 2014 Fedora Release Engineering <rel-eng@lists.fedoraproject.org> - 003.03-6
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_21_Mass_Rebuild
+
+* Sat Aug 03 2013 Fedora Release Engineering <rel-eng@lists.fedoraproject.org> - 003.03-5
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_20_Mass_Rebuild
 
 * Thu Feb 14 2013 Fedora Release Engineering <rel-eng@lists.fedoraproject.org> - 003.03-4
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_19_Mass_Rebuild
